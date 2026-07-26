@@ -44,6 +44,7 @@ The internal SSD is officially user-replaceable: the Steam Machine takes standar
 - [M.2 SSD Replacement Guide — iFixit](https://www.ifixit.com/Guide/Steam+Machine+(2nd+Generation)+M.2+SSD+Hard+drive+Replacement/224781) — Step-by-step drive swap with photos (feet screws, backplate, retaining screw).
 - [Steam Machine Teardown — iFixit](https://www.ifixit.com/News/5665/steam-machine-teardown) — What's inside and how repairable it is.
 - [SteamOS Recovery — Steam Support](https://help.steampowered.com/en/faqs/view/1B71-EDF2-EB6D-2BB3) — Official recovery image and reinstall instructions; you'll need this after installing a fresh drive.
+- [Steam Machine Storage Reference](https://royalstrawberry.com/en/tech-gadgets/steam-machine-storage-reference/) — Sourced compatibility table: which M.2 sizes fit, microSD limits, and what a swap requires.
 - [Best SSDs for the Steam Machine](https://royalstrawberry.com/en/tech-gadgets/best-ssd-steam-machine/) — Which 2230/2280 NVMe drives fit and which to buy at each capacity.
 - [Best microSD Cards for the Steam Machine](https://royalstrawberry.com/en/tech-gadgets/best-microsd-steam-machine/) — Why UHS-I is the ceiling and which cards make sense.
 - [Upgrading SSD — Steam Community discussion](https://steamcommunity.com/discussions/forum/11/834998413871401526/) — Community thread on the SSD swap.
