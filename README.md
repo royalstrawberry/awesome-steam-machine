@@ -127,6 +127,7 @@ Don't have the official box? The community builds its own.
 - [Proton-GE](https://github.com/GloriousEggroll/proton-ge-custom) - Community Proton build with extra media codecs and game-specific patches.
 - [ProtonUp-Qt](https://github.com/DavidoTek/ProtonUp-Qt) - Install and manage alternative Proton and Wine builds.
 - [umu-launcher](https://github.com/Open-Wine-Components/umu-launcher) - Run any game with Proton outside of Steam.
+- [TuxGamesVerdict](https://tuxgamesverdict.com/) - Built on ProtonDB's open data, with followed games that flag new reports, VR and anti-cheat details, and verdicts from the last 90 days.
 
 ## Launchers & Emulation
 
